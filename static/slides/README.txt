@@ -1,0 +1,1 @@
+Put your event photos here as slide1.jpg, slide2.jpg, slide3.jpg, slide4.jpg (about 1600x700 px). They appear automatically behind the home page slider text. Until then the colour backgrounds are shown.
